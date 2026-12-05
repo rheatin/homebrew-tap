@@ -1,6 +1,6 @@
 cask "purah" do
   version "0.9.3"
-  sha256 "b7974acd33c86e164a86bb9b717f72056961b2e241d4a3720482ab54bb3d0066"
+  sha256 "d527f48fd5d84c8fbf3192d0903efe8ef4f80da646b12188656ebe3d40312236"
 
   url "https://github.com/rheatin/Purah/releases/download/v#{version}/Purah-v#{version}-macOS.zip"
   name "Purah"
